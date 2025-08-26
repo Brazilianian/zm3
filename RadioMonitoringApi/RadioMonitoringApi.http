@@ -1,0 +1,6 @@
+@RadioMonitoringApi_HostAddress = http://localhost:5122
+
+GET {{RadioMonitoringApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
